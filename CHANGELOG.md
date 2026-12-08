@@ -3,6 +3,14 @@
 All notable changes to Ludus. Versions follow the app's version number (`Info.plist`,
 `windows/Ludus.csproj`).
 
+## 1.12.81 (8 Dec 2026)
+- The "Up to date" button now has a dark green 3D edge, in light and dark mode.
+- Mac: signed with a Developer ID and notarised by Apple.
+
+## 1.12.80 (23 Nov 2026)
+- The "Up to date" check shows a green tick.
+- Mac: the panel no longer opens by itself at launch, and the app installs to one folder (Applications).
+
 ## 1.12.79 (16 Nov 2026)
 - Mac: the app icon now updates after an in-app update (the new app is stamped and re-registered with macOS, so Finder and the Dock stop showing the old cached icon).
 
