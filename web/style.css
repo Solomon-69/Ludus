@@ -869,6 +869,7 @@ svg { display: block; }
 :root:not(.flat) .icon-btn, :root:not(.flat) .card, :root:not(.flat) .seg-thumb, :root:not(.flat) .lk-btn, :root:not(.flat) .lk-opt { --face: var(--surface); }
 :root:not(.flat) .btn.primary, :root:not(.flat) .mode-tab.is-on, :root:not(.flat) .tab-pill, :root:not(.flat) .pick-chips .chip.is-on, :root:not(.flat) .lk-chip.on { --face: var(--ink); }
 :root:not(.flat) .small-btn.warm { --face: #E8833A; }
+:root:not(.flat) .small-btn.ok { --face: #33c76b; --edge-c: color-mix(in srgb, #33c76b 60%, #000); }
 :root:not(.flat) .ih-guess { --face: #6cb928; }
 :root:not(.flat) .lk-primary { --face: var(--accent); }
 :root:not(.flat) .lk-opt.right { --face: var(--good); }
@@ -977,7 +978,7 @@ svg { display: block; }
 :root:not(.flat):not([data-theme="dark"]) .pick-chips .chip.is-on, :root:not(.flat):not([data-theme="dark"]) .lk-chip.on {
   background: var(--ink-face); --face: var(--ink-face); --edge-c: var(--ink);
 }
-:root:not(.flat)[data-theme="dark"] .btn:not(.primary):not(.ghost), :root:not(.flat)[data-theme="dark"] .small-btn:not(.warm), :root:not(.flat)[data-theme="dark"] .icon-btn,
+:root:not(.flat)[data-theme="dark"] .btn:not(.primary):not(.ghost), :root:not(.flat)[data-theme="dark"] .small-btn:not(.warm):not(.ok), :root:not(.flat)[data-theme="dark"] .icon-btn,
 :root:not(.flat)[data-theme="dark"] .card, :root:not(.flat)[data-theme="dark"] .seg-thumb, :root:not(.flat)[data-theme="dark"] .vs-toggle button.is-on,
 :root:not(.flat)[data-theme="dark"] .lk-btn:not(.lk-primary), :root:not(.flat)[data-theme="dark"] .lk-opt:not(.right):not(.wrong),
 :root:not(.flat)[data-theme="dark"] .pick-chips .chip:not(.is-on) { --edge-c: color-mix(in srgb, var(--face) 8%, #000); }
